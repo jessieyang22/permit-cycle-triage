@@ -1,0 +1,68 @@
+{
+  "label": "numberreviewcycles >= 3",
+  "train_n": 11219,
+  "test_n": 3683,
+  "train_window": "applied 2019-01-01 to 2023-01-01 (exclusive)",
+  "test_window": "applied 2023-01-01 to 2024-07-01 (exclusive)",
+  "top_share": 0.2,
+  "models": {
+    "permit_class_rate": {
+      "auc": 0.5965,
+      "k": 737,
+      "precision": 0.6459,
+      "recall": 0.2125,
+      "base_rate": 0.6082,
+      "share_of_correction_days": 0.235
+    },
+    "intake_fields_no_text": {
+      "auc": 0.7394,
+      "k": 737,
+      "precision": 0.9512,
+      "recall": 0.3129,
+      "base_rate": 0.6082,
+      "share_of_correction_days": 0.3531
+    },
+    "intake_fields_plus_description": {
+      "auc": 0.7571,
+      "k": 737,
+      "precision": 0.9512,
+      "recall": 0.3129,
+      "base_rate": 0.6082,
+      "share_of_correction_days": 0.3581
+    }
+  },
+  "top_text_terms_up": [
+    "and exterior",
+    "construct",
+    "helical",
+    "shoring",
+    "foundation",
+    "establish",
+    "site",
+    "of building",
+    "construct single",
+    "shoring and",
+    "included",
+    "excavation",
+    "existing building",
+    "establish use",
+    "area"
+  ],
+  "top_text_terms_down": [
+    "alterations",
+    "install",
+    "monopole",
+    "on",
+    "for attached",
+    "in",
+    "basement addition",
+    "existing minor",
+    "building on",
+    "pre",
+    "medical",
+    "voluntary seismic",
+    "construct dormer",
+    "equipment per",
+    "south"
+  ]
+}

@@ -1,0 +1,5 @@
+cyc_bucket,permits,median_review_days,median_city_days,median_applicant_days,total_review_days,share_of_permits,share_of_review_days
+1-2,5725,50.0,29.0,14.0,378881.0,0.3842,0.1494
+3,4524,103.0,45.0,50.0,626981.0,0.3036,0.2472
+4,2584,196.0,76.0,100.5,613775.0,0.1734,0.242
+5+,2069,347.0,125.0,197.0,916732.0,0.1388,0.3614

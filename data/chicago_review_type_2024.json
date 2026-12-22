@@ -1,0 +1,62 @@
+[
+ {
+  "review_type": "EXPRESS PERMIT PROGRAM",
+  "n": "21434",
+  "median_days": "2",
+  "mean_days": "9.3456191098255109"
+ },
+ {
+  "review_type": "STANDARD PLAN REVIEW",
+  "n": "4309",
+  "median_days": "62",
+  "mean_days": "103.2090972383383616"
+ },
+ {
+  "review_type": "SELF CERT",
+  "n": "2834",
+  "median_days": "27",
+  "mean_days": "47.1432604093154552"
+ },
+ {
+  "review_type": "SIGN PERMIT",
+  "n": "2416",
+  "median_days": "35",
+  "mean_days": "114.6146523178807947"
+ },
+ {
+  "review_type": "CONVEYANCE DEVICE PERMIT",
+  "n": "1171",
+  "median_days": "0",
+  "mean_days": "1.3057216054654142"
+ },
+ {
+  "review_type": "DEMOLITION PERMIT",
+  "n": "635",
+  "median_days": "0",
+  "mean_days": "9.0472440944881890"
+ },
+ {
+  "review_type": "EASY PERMIT",
+  "n": "370",
+  "median_days": "0",
+  "mean_days": "5.0325203252032520"
+ },
+ {
+  "review_type": "DIRECT DEVELOPER SERVICES",
+  "n": "251",
+  "median_days": "98",
+  "mean_days": "149.1035856573705179"
+ },
+ {
+  "review_type": "TRADITIONAL DEVELOPER SERVICES",
+  "n": "17",
+  "median_days": "0",
+  "mean_days": "3.4117647058823529"
+ },
+ {
+  "review_type": "EASY PERMIT WEB",
+  "n": "2",
+  "median_days": "140.5",
+  "mean_days": "140.5000000000000000"
+ }
+]
